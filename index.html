@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Digitalbank landing page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    .container{
+      display: flex;
+      flex-direction: column;
+    }
+    .container1{
+      display: flex;
+      gap: 20px;
+      justify-content: space-between;
+      padding: 30px;
+      
+      
+    }
+    .Request{
+        color: white;
+        height: 50px;
+        width: 160px;
+        border-radius: 350px;
+        border-color: aqua;
+        background: linear-gradient(to left, #9BE4A9,#91D2DC);
+        lighting-color: aquamarine;
+        border:none
+        
+        
+      }
+    nav {
+        display: flex;
+      }
+      .hidden {
+        display: none;
+      }
+      .navbuttom{
+        border: none;
+        background-color: white;
+        
+      }
+      h1{
+        font-size: 50px;
+      }
+      p{
+        color: gray;
+      }
+      .container2{
+        display: flex;
+        flex-direction: column;
+        margin-left: 100px;
+        margin-top: 150px;
+      }
+      .mockups{
+        height: 800px;
+        width: 700px;
+        margin-left: 700px;
+        margin-top: -400px;
+      }
+      .box4{
+        display: flex;
+        gap: 60px;
+        margin-top: 100px;
+      }
+      .container3{
+        margin-left: 100px;
+      }
+      .box{
+        height: 397px;
+        width: 255px;
+        background-color: #f3f8f4;
+      }
+      .money{
+        height: 201px;
+        width: 255px;
+      }
+      h5{
+        color: gray;
+        margin-left: 10px;
+        
+      }
+      h3{
+        color: rgb(58, 57, 57);
+        margin-left: 10px;
+        margin-top: -15px;
+      }
+      .sm{
+        color: gray;
+        margin-left: 10px;
+        margin-top: -10px;
+
+      }
+      .later{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+      .Articles{
+        margin-left: 90px;
+        margin-top: -10px;
+        
+      }
+      .container4{
+        margin-top: 100px;
+      }
+      
+      @media screen and (max-width: 500px) {
+        nav {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+        }
+      }
+  </style>
+</head>
+<body>
+
+
+  <div class="container">
+
+    <div class="container1">
+      <img src="logo-dark.svg" alt="">
+      <nav>
+        <ul class="nav-link">
+          <button class="navbuttom">HOME</button>
+          <div class="link-dropdowm hidden">
+            <li>Home extension 1</li>
+            <li>Home extension 2</li>
+            <li>Home extension 3</li>
+          </div>
+        </ul>
+        <ul class="nav-link">
+          <button class="navbuttom">About</button>
+          <div class="link-dropdowm hidden">
+            <li>Home extension 1</li>
+            <li>Home extension 2</li>
+            <li>Home extension 3</li>
+          </div>
+        </ul>
+        <ul class="nav-link">
+          <button class="navbuttom">Contact</button>
+          <div class="link-dropdowm hidden">
+            <li>Home extension 1</li>
+            <li>Home extension 2</li>
+            <li>Home extension 3</li>
+          </div>
+        </ul>
+        <ul class="nav-link">
+          <button class="navbuttom">Blog</button>
+          <div class="link-dropdowm hidden">
+            <li>Home extension 1</li>
+            <li>Home extension 2</li>
+            <li>Home extension 3</li>
+          </div>
+        </ul>
+        <ul class="nav-link">
+          <button class="navbuttom">Careers</button>
+          <div class="link-dropdowm hidden">
+            <li>Home extension 1</li>
+            <li>Home extension 2</li>
+            <li>Home extension 3</li>
+          </div>
+        </ul>
+      </nav>
+      <button class="Request ">Request Invite</button>
+    </div>
+
+    <div class="container2">
+      <div class="box2">
+        <h1>Next generation <br>digital banking</h1>
+        <p>Take your financial life online. Your Digitalbank <br>account will be a one-stop-shop 
+        for spending, saving,<br> budgeting, investing, and much more.</p>
+        <button class="Request">Request Invite</button>
+      </div>
+      <img src="image-mockups.png" alt="" class="mockups">
+    </div>
+
+    <div class="container3">
+      <h1> Why choose Digitalbank?</h1>
+      <p> We leverage Open Banking to turn your bank account into your financial hub. <br> Control 
+  your finances like never before.</p>
+
+       <div class="box4">
+          <div>
+            <img src="icon-online.svg" alt="">
+            <h2>Online Banking</h2>
+            <p> Our modern web and mobile <br> applications allow you to keep <br> track of your finances 
+             wherever <br> you are in the world.</p>
+          </div>
+          <div>
+            <img src="icon-budgeting.svg" alt="">
+            <h2>Simple Budgeting</h2>
+            <p>  See exactly where your money <br> goes each month. Receive <br> notifications when you’re 
+  close to <br> hitting your limits.
+</p>
+          </div>
+          <div>
+            <img src="icon-onboarding.svg" alt="">
+            <h2>Fast Onboarding</h2>
+            <p>  We don’t do branches. Open your <br> account in minutes online and start <br>taking control 
+  of your finances <br> right away.
+.</p>
+          </div>
+          <div>
+            <img src="icon-api.svg" alt="">
+            <h2> Open API</h2>
+            <p> Manage your savings, investments, <br> pension, and much more from one <br> account. Tracking 
+  your money has <br> never been easier.</p>
+          </div>
+       </div>
+    </div>
+
+    <div class="container4">
+      <h1 class="Articles">Latest Articles</h1>
+      <div class="later">
+      <div class="box">
+        <img src="image-currency.jpg" alt=" " class="money">
+        <h5>By Claire Robinson</h5>
+        <h3>Receive money in any <br> currency with no fees</h3>
+        <p class="sm">The world is getting smaller and <br>we’re becoming more mobile. So <br>why should you be 
+  forced to only <br>receive money in a single …</p>
+      </div>
+      <div class="box">
+        <img src="image-restaurant.jpg" alt=" " class="money">
+        <h5> By Wilson Hutton</h5>
+        <h3>Treat yourself without worrying about money</h3>
+        <p class="sm">Our simple budgeting feature allows you to separate out your spending and set 
+  realistic limits each month. That means you …</p>
+      </div>
+      <div class="box">
+        <img src="image-plane.jpg" alt=" " class="money">
+        <h5> By Wilson Hutton</h5>
+        <h3>Take your Digitalbank card wherever you go</h3>
+        <p class="sm">We want you to enjoy your travels. This is why we don’t charge any fees on purchases 
+  while you’re abroad. We’ll even show you …</p>
+      </div>
+      <div class="box">
+        <img src="image-confetti.jpg" alt=" " class="money">
+        <h5>By Claire Robinson</h5>
+        <h3> Our invite-only Beta accounts are now live!</h3>
+        <p class="sm">After a lot of hard work by the whole team, we’re excited to launch our closed beta. 
+  It’s easy to request an invite through the site ...</p>
+      </div>
+    </div>
+    </div>
+
+
+  </div>
+  <!-- 
+
+
+  By Wilson Hutton
+  Treat yourself without worrying about money
+  Our simple budgeting feature allows you to separate out your spending and set 
+  realistic limits each month. That means you …
+
+  By Wilson Hutton
+  Take your Digitalbank card wherever you go
+  We want you to enjoy your travels. This is why we don’t charge any fees on purchases 
+  while you’re abroad. We’ll even show you …
+
+  By Claire Robinson
+  Our invite-only Beta accounts are now live!
+  After a lot of hard work by the whole team, we’re excited to launch our closed beta. 
+  It’s easy to request an invite through the site ...
+
+  
+
+  About Us
+  Contact
+  Blog
+  Careers
+  Support
+  Privacy Policy
+
+  Request Invite
+
+  © Digitalbank. All Rights Reserved -->
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+</body>
+</html>
